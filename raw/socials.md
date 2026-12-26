@@ -6,7 +6,7 @@
 
 # socials
 
-find me anywhere else!
+find me elsewhere!
 
 ## links
 

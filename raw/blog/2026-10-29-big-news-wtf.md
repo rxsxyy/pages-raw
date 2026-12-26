@@ -4,10 +4,10 @@
 
 ---
 
-# BIG NEWS WTF?! (29/10)
+# BIG NEWS WTF?! (10/29)
 
 first off i want to apologize for the lack of updates for my dear... 0... readers, but! including everything you see here (also wow it looks so pretty) i can now proudly celebrate that everything did just fine, and life is for living like obviously ;)))  
-secondly i just wanted to update you all on the new look! this new look took me a while to make because this was generated with a neat little program called [pagen](https://codeberg.org/rxsxyy/pagen)!! a somewhat barebones but very flexible "static site generator" (its actually just a markdown to html converter with some pretty neat additions but we wont talk abt that haha)
+secondly i just wanted to update you all on the new look! this new look took me a while to make because this was generated with a neat little program called [pagen](https://github.com/rxsxyy/pagen)!! a somewhat barebones but very flexible "static site generator" (its actually just a markdown to html converter with some pretty neat additions but we wont talk abt that haha)
 
 ## thoughts
 

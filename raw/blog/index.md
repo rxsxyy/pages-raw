@@ -4,11 +4,11 @@
 
 ---
 
-# current post
+# blog
 
 - [almost there (11/26)](/blog/2026-11-26-almost-there)
 
-## blog archive
+## archive
 
 ### 2026
 

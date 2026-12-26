@@ -1,6 +1,0 @@
-# todo
-
-- [ ] add a favicon to assets/
-- [ ] check after a build that `&lt;` in the bsearch gist renders as `<` (and not literally)
-- [ ] christmas post: rename `blog/2026-12-25-christmas-.md.ignore` (broken slug) and add it to blog/index.md as the current post when publishing
-- [ ] fill in TBD sections: socials -> friends, extra -> gallery, extra -> music
